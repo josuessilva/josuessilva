@@ -17,7 +17,7 @@
 ### 🚀 Projetos em destaque
 [![Depths-of-Code](https://github-readme-stats.vercel.app/api/pin/?username=josuessilva&repo=Depths-of-Code&theme=tokyonight)](https://github.com/josuessilva/Depths-of-Code)
 
-> Outros projetos: coloque aqui os repositórios que quer destacar (cada um com um cartão similar).
+
 
 ### 📊 Estatísticas
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=josuessilva&layout=compact&theme=tokyonight)
